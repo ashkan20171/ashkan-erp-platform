@@ -1,0 +1,7 @@
+{
+  "product": "AshkanERP",
+  "version": "1.28.0",
+  "phase": 128,
+  "release_type": "production",
+  "ships_with_database": false
+}

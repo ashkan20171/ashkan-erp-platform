@@ -1,0 +1,1111 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "score": 100,
+  "passed": 39,
+  "failed": 0,
+  "blocked": 78,
+  "total": 117,
+  "checked_at": "2026-12-04T12:56:28",
+  "categories": [
+    "Commercial",
+    "Core",
+    "Enterprise",
+    "Finance",
+    "Operations",
+    "Security"
+  ],
+  "module_count": 39,
+  "category_summary": {
+    "Core": {
+      "passed": 1,
+      "failed": 0,
+      "blocked": 2,
+      "total": 3
+    },
+    "Security": {
+      "passed": 2,
+      "failed": 0,
+      "blocked": 4,
+      "total": 6
+    },
+    "Finance": {
+      "passed": 8,
+      "failed": 0,
+      "blocked": 16,
+      "total": 24
+    },
+    "Commercial": {
+      "passed": 4,
+      "failed": 0,
+      "blocked": 8,
+      "total": 12
+    },
+    "Operations": {
+      "passed": 9,
+      "failed": 0,
+      "blocked": 18,
+      "total": 27
+    },
+    "Enterprise": {
+      "passed": 15,
+      "failed": 0,
+      "blocked": 30,
+      "total": 45
+    }
+  },
+  "checks": [
+    {
+      "module": "Authentication",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 164,
+      "category": "Core",
+      "code": "Authentication.IMPORT"
+    },
+    {
+      "module": "Authentication",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Core",
+      "code": "Authentication.SERVICE"
+    },
+    {
+      "module": "Authentication",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.profile_security present",
+      "duration_ms": 1,
+      "category": "Core",
+      "code": "Authentication.UI"
+    },
+    {
+      "module": "Security",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Security",
+      "code": "Security.IMPORT"
+    },
+    {
+      "module": "Security",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Security",
+      "code": "Security.SERVICE"
+    },
+    {
+      "module": "Security",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.security_performance_page present",
+      "duration_ms": 1,
+      "category": "Security",
+      "code": "Security.UI"
+    },
+    {
+      "module": "RBAC Governance",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Security",
+      "code": "RBAC Governance.IMPORT"
+    },
+    {
+      "module": "RBAC Governance",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Security",
+      "code": "RBAC Governance.SERVICE"
+    },
+    {
+      "module": "RBAC Governance",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.security_governance_page present",
+      "duration_ms": 0,
+      "category": "Security",
+      "code": "RBAC Governance.UI"
+    },
+    {
+      "module": "Finance",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "Finance.IMPORT"
+    },
+    {
+      "module": "Finance",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Finance.SERVICE"
+    },
+    {
+      "module": "Finance",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.finance_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Finance.UI"
+    },
+    {
+      "module": "Financial Reports",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Financial Reports.IMPORT"
+    },
+    {
+      "module": "Financial Reports",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Financial Reports.SERVICE"
+    },
+    {
+      "module": "Financial Reports",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.financial_reports_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Financial Reports.UI"
+    },
+    {
+      "module": "Fiscal Periods",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Fiscal Periods.IMPORT"
+    },
+    {
+      "module": "Fiscal Periods",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Fiscal Periods.SERVICE"
+    },
+    {
+      "module": "Fiscal Periods",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.fiscal_periods_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Fiscal Periods.UI"
+    },
+    {
+      "module": "General Ledger",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "General Ledger.IMPORT"
+    },
+    {
+      "module": "General Ledger",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "General Ledger.SERVICE"
+    },
+    {
+      "module": "General Ledger",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.general_ledger_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "General Ledger.UI"
+    },
+    {
+      "module": "Tax & VAT",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "Tax & VAT.IMPORT"
+    },
+    {
+      "module": "Tax & VAT",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Tax & VAT.SERVICE"
+    },
+    {
+      "module": "Tax & VAT",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.tax_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Tax & VAT.UI"
+    },
+    {
+      "module": "Treasury",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "Treasury.IMPORT"
+    },
+    {
+      "module": "Treasury",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "Treasury.SERVICE"
+    },
+    {
+      "module": "Treasury",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.treasury_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Treasury.UI"
+    },
+    {
+      "module": "Accounts Receivable",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Finance",
+      "code": "Accounts Receivable.IMPORT"
+    },
+    {
+      "module": "Accounts Receivable",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Accounts Receivable.SERVICE"
+    },
+    {
+      "module": "Accounts Receivable",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.accounts_receivable_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Accounts Receivable.UI"
+    },
+    {
+      "module": "Accounts Payable",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Accounts Payable.IMPORT"
+    },
+    {
+      "module": "Accounts Payable",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Accounts Payable.SERVICE"
+    },
+    {
+      "module": "Accounts Payable",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.purchases_page present",
+      "duration_ms": 0,
+      "category": "Finance",
+      "code": "Accounts Payable.UI"
+    },
+    {
+      "module": "Commerce",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "Commerce.IMPORT"
+    },
+    {
+      "module": "Commerce",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "Commerce.SERVICE"
+    },
+    {
+      "module": "Commerce",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.sales_page present",
+      "duration_ms": 0,
+      "category": "Commercial",
+      "code": "Commerce.UI"
+    },
+    {
+      "module": "CRM",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "CRM.IMPORT"
+    },
+    {
+      "module": "CRM",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "CRM.SERVICE"
+    },
+    {
+      "module": "CRM",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.crm_page present",
+      "duration_ms": 0,
+      "category": "Commercial",
+      "code": "CRM.UI"
+    },
+    {
+      "module": "Sales & Marketing",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "Sales & Marketing.IMPORT"
+    },
+    {
+      "module": "Sales & Marketing",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Commercial",
+      "code": "Sales & Marketing.SERVICE"
+    },
+    {
+      "module": "Sales & Marketing",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.sales_marketing_page present",
+      "duration_ms": 0,
+      "category": "Commercial",
+      "code": "Sales & Marketing.UI"
+    },
+    {
+      "module": "Partners",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "Partners.IMPORT"
+    },
+    {
+      "module": "Partners",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Commercial",
+      "code": "Partners.SERVICE"
+    },
+    {
+      "module": "Partners",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.partners_page present",
+      "duration_ms": 0,
+      "category": "Commercial",
+      "code": "Partners.UI"
+    },
+    {
+      "module": "Inventory",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Inventory.IMPORT"
+    },
+    {
+      "module": "Inventory",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Inventory.SERVICE"
+    },
+    {
+      "module": "Inventory",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.inventory_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Inventory.UI"
+    },
+    {
+      "module": "Manufacturing",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Manufacturing.IMPORT"
+    },
+    {
+      "module": "Manufacturing",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Manufacturing.SERVICE"
+    },
+    {
+      "module": "Manufacturing",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.manufacturing_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Manufacturing.UI"
+    },
+    {
+      "module": "Quality",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Quality.IMPORT"
+    },
+    {
+      "module": "Quality",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Quality.SERVICE"
+    },
+    {
+      "module": "Quality",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.compliance_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Quality.UI"
+    },
+    {
+      "module": "Supplier Quality",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Supplier Quality.IMPORT"
+    },
+    {
+      "module": "Supplier Quality",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Supplier Quality.SERVICE"
+    },
+    {
+      "module": "Supplier Quality",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.procurement_planning_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Supplier Quality.UI"
+    },
+    {
+      "module": "Planning",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Planning.IMPORT"
+    },
+    {
+      "module": "Planning",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Planning.SERVICE"
+    },
+    {
+      "module": "Planning",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.planning_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Planning.UI"
+    },
+    {
+      "module": "Procurement Planning",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Procurement Planning.IMPORT"
+    },
+    {
+      "module": "Procurement Planning",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Procurement Planning.SERVICE"
+    },
+    {
+      "module": "Procurement Planning",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.procurement_planning_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Procurement Planning.UI"
+    },
+    {
+      "module": "Logistics",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Logistics.IMPORT"
+    },
+    {
+      "module": "Logistics",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Logistics.SERVICE"
+    },
+    {
+      "module": "Logistics",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.logistics_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Logistics.UI"
+    },
+    {
+      "module": "Fulfillment",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Fulfillment.IMPORT"
+    },
+    {
+      "module": "Fulfillment",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Fulfillment.SERVICE"
+    },
+    {
+      "module": "Fulfillment",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.fulfillment_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Fulfillment.UI"
+    },
+    {
+      "module": "Fleet",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Fleet.IMPORT"
+    },
+    {
+      "module": "Fleet",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Operations",
+      "code": "Fleet.SERVICE"
+    },
+    {
+      "module": "Fleet",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.fleet_page present",
+      "duration_ms": 0,
+      "category": "Operations",
+      "code": "Fleet.UI"
+    },
+    {
+      "module": "HR & Payroll",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "HR & Payroll.IMPORT"
+    },
+    {
+      "module": "HR & Payroll",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "HR & Payroll.SERVICE"
+    },
+    {
+      "module": "HR & Payroll",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.hr_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "HR & Payroll.UI"
+    },
+    {
+      "module": "Projects",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Projects.IMPORT"
+    },
+    {
+      "module": "Projects",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Projects.SERVICE"
+    },
+    {
+      "module": "Projects",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.projects_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Projects.UI"
+    },
+    {
+      "module": "Project Accounting",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Project Accounting.IMPORT"
+    },
+    {
+      "module": "Project Accounting",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Project Accounting.SERVICE"
+    },
+    {
+      "module": "Project Accounting",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.project_accounting_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Project Accounting.UI"
+    },
+    {
+      "module": "Contracts & Legal",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Contracts & Legal.IMPORT"
+    },
+    {
+      "module": "Contracts & Legal",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Contracts & Legal.SERVICE"
+    },
+    {
+      "module": "Contracts & Legal",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.contracts_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Contracts & Legal.UI"
+    },
+    {
+      "module": "Maintenance / EAM",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Maintenance / EAM.IMPORT"
+    },
+    {
+      "module": "Maintenance / EAM",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Maintenance / EAM.SERVICE"
+    },
+    {
+      "module": "Maintenance / EAM",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.maintenance_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Maintenance / EAM.UI"
+    },
+    {
+      "module": "Fixed Assets",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Fixed Assets.IMPORT"
+    },
+    {
+      "module": "Fixed Assets",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Fixed Assets.SERVICE"
+    },
+    {
+      "module": "Fixed Assets",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.fixed_assets_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Fixed Assets.UI"
+    },
+    {
+      "module": "Workflow",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Workflow.IMPORT"
+    },
+    {
+      "module": "Workflow",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Workflow.SERVICE"
+    },
+    {
+      "module": "Workflow",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.workflow present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Workflow.UI"
+    },
+    {
+      "module": "Document Management",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Document Management.IMPORT"
+    },
+    {
+      "module": "Document Management",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Document Management.SERVICE"
+    },
+    {
+      "module": "Document Management",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.documents present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Document Management.UI"
+    },
+    {
+      "module": "Reporting",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Reporting.IMPORT"
+    },
+    {
+      "module": "Reporting",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Reporting.SERVICE"
+    },
+    {
+      "module": "Reporting",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.enterprise_reporting_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Reporting.UI"
+    },
+    {
+      "module": "Integration Hub",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Integration Hub.IMPORT"
+    },
+    {
+      "module": "Integration Hub",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Integration Hub.SERVICE"
+    },
+    {
+      "module": "Integration Hub",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.integration_hub_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Integration Hub.UI"
+    },
+    {
+      "module": "Multi-Company",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Multi-Company.IMPORT"
+    },
+    {
+      "module": "Multi-Company",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Multi-Company.SERVICE"
+    },
+    {
+      "module": "Multi-Company",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.multi_company_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Multi-Company.UI"
+    },
+    {
+      "module": "Group Consolidation",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Group Consolidation.IMPORT"
+    },
+    {
+      "module": "Group Consolidation",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Group Consolidation.SERVICE"
+    },
+    {
+      "module": "Group Consolidation",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.group_consolidation_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Group Consolidation.UI"
+    },
+    {
+      "module": "Compliance & Audit",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Compliance & Audit.IMPORT"
+    },
+    {
+      "module": "Compliance & Audit",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Compliance & Audit.SERVICE"
+    },
+    {
+      "module": "Compliance & Audit",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.compliance_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Compliance & Audit.UI"
+    },
+    {
+      "module": "Backup & DR",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 2,
+      "category": "Enterprise",
+      "code": "Backup & DR.IMPORT"
+    },
+    {
+      "module": "Backup & DR",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Backup & DR.SERVICE"
+    },
+    {
+      "module": "Backup & DR",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.disaster_recovery_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Backup & DR.UI"
+    },
+    {
+      "module": "Data Integrity",
+      "title": "Service import",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 1,
+      "category": "Enterprise",
+      "code": "Data Integrity.IMPORT"
+    },
+    {
+      "module": "Data Integrity",
+      "title": "Service initialization",
+      "status": "BLOCKED",
+      "details": "Environment dependency missing: bcrypt",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Data Integrity.SERVICE"
+    },
+    {
+      "module": "Data Integrity",
+      "title": "UI page contract",
+      "status": "PASS",
+      "details": "UI contract MainWindow.data_integrity_page present",
+      "duration_ms": 0,
+      "category": "Enterprise",
+      "code": "Data Integrity.UI"
+    }
+  ]
+}
